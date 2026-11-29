@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Contrasena {
+public class ContrasenaApe6 {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
