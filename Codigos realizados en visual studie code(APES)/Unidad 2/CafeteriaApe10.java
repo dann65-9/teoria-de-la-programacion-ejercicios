@@ -8,34 +8,34 @@ public class CafeteriaApe10 {
         String nombre = "";
         float precio = 0, valor = 0, total = 0;
 
-        System.out.print("Ingrese la cantidad de clientes: ");
+        System.out.print("Cantidad de clientes: ");
         clientes = sc.nextInt();
         while (clientes <= 0) {
-            System.out.print("Cantidad incorrecta. Ingrese nuevamente: ");
+            System.out.print("Cantidad equivocada. Eligue otra vez: ");
             clientes = sc.nextInt();
         }
         sc.nextLine();
 
         for (i = 1; i <= clientes; i++) {
             System.out.println("\nCliente numero: " + i);
-            System.out.print("Ingrese el nombre: ");
+            System.out.print("Nombre del cliente: ");
             nombre = sc.nextLine().trim();
 
             producto = 0;
             while (producto < 1 || producto > 3) {
-                System.out.print("Tipo de producto (1=Cafe, 2=Sandwich, 3=Jugo natural): ");
+                System.out.print("Menu del dia (1=Cafe, 2=Sandwich, 3=Jugo): ");
                 producto = sc.nextInt();
                 if (producto < 1 || producto > 3) {
-                    System.out.println("Error: producto invalido.");
+                    System.out.println("Error: producto no valido.");
                 }
             }
 
             cantidad = 0;
             while (cantidad < 1) {
-                System.out.print("Ingrese la cantidad de productos: ");
+                System.out.print("Ingrese la cantidad de menu consumido: ");
                 cantidad = sc.nextInt();
                 if (cantidad < 1) {
-                    System.out.println("Error: cantidad invalida.");
+                    System.out.println("Error: cantidad no valida.");
                 }
             }
             sc.nextLine();
@@ -52,7 +52,7 @@ public class CafeteriaApe10 {
 
             valor = precio * cantidad;
             total += valor;
-            System.out.println(nombre + ", valor a pagar: $" + valor);
+            System.out.println(nombre + ", su valor a pagar: $" + valor);
         }
 
         System.out.println("\nTotal recaudado: $" + total);
